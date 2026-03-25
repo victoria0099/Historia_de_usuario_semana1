@@ -1,33 +1,123 @@
-# Product Cost Calculator
-## Description
+# Sistema de Gestión de Inventario
 
-This project is a simple Python program created for a development course.
-It is a basic calculator that helps the user compute the total cost of a product.
+## Descripción del Proyecto
 
-The program asks the user for the product name, the unit price, and the quantity. It then calculates the total cost based on the information provided.
+Este proyecto es un Sistema de Gestión de Inventario desarrollado en Python** que permite administrar productos mediante un menú interactivo en la consola.
 
-## How it works
+El programa permite a los usuarios agregar, visualizar, buscar, actualizar y eliminar productos del inventario.
+Además, puede calcular estadísticas del inventario y guardar o cargar los datos utilizando archivos CSV.
 
-**1.** The program starts running in the Python environment.
+Este proyecto fue desarrollado para practicar conceptos fundamentales de programación en Python como:
 
-**2.** The system asks the user to enter the product name.
+* Uso de funciones
+* Listas y diccionarios
+* Manejo de archivos
+* Manejo de errores
 
-**3.** The program asks the user to enter the unit price of the product.
+---
 
-**4.** The program asks the user to enter the quantity of the product.
+## Funcionalidades
 
-**5.** The system converts the unit price to a float value.
+El sistema incluye las siguientes funcionalidades:
 
-**6.** The program converts the quantity to an integer.
+* Agregar nuevos productos al inventario
+* Mostrar todos los productos almacenados
+* Buscar productos por nombre
+* Actualizar información de productos (precio o cantidad)
+* Eliminar productos del inventario
+* Calcular estadísticas del inventario
+* Guardar el inventario en un archivo CSV
+* Cargar el inventario desde un archivo CSV
 
-**7.** The system multiplies the unit price by the quantity.
+---
 
-**8.** The program calculates the total cost.
+## Tecnologías Utilizadas
 
-Finally, the system displays the product information and the total cost to the user.
+* **Python 3**
+* **Manejo de archivos CSV**
 
-The program collects user input and processes the information step by step. It uses simple arithmetic operations to calculate the result.
+---
 
-## Status
+## Estructura del Proyecto
 
-The project is currently running as a basic prototype and is being used to practice Python programming and documentation skills.
+```
+inventory-management/
+│
+├── main.py
+│
+├── src/
+│   ├── servicios.py
+│   └── archivos.py
+│
+├── inventario.csv
+│
+└── README.md
+```
+
+### Descripción de los Archivos
+
+**main.py**
+
+Es el archivo principal del programa.
+Controla el menú interactivo y conecta las funciones que permiten gestionar el inventario.
+
+**servicios.py**
+
+Contiene las funciones principales del sistema como:
+
+* Agregar productos
+* Mostrar inventario
+* Buscar productos
+* Actualizar productos
+* Eliminar productos
+* Calcular estadísticas
+
+**archivos.py**
+
+Se encarga del manejo de archivos, incluyendo:
+
+* Guardar el inventario en un archivo CSV
+* Cargar los datos del inventario desde un archivo CSV
+
+---
+
+## Cómo Ejecutar el Programa
+
+1. Descargar o clonar el repositorio
+2. Abrir la carpeta del proyecto en el editor de código
+3. Verificar que Python esté instalado en el sistema
+4. Ejecutar el siguiente comando en la terminal:
+
+```
+python main.py
+```
+
+5. Usar el menú que aparece en la consola para gestionar el inventario.
+
+---
+
+## Opciones del Menú
+
+El programa muestra las siguientes opciones:
+
+```
+1. Agregar producto
+2. Mostrar inventario
+3. Buscar producto
+4. Actualizar producto
+5. Eliminar producto
+6. Calcular estadísticas
+7. Guardar CSV
+8. Cargar CSV
+9. Salir
+```
+
+Cada opción permite realizar una acción diferente dentro del sistema de inventario.
+
+---
+
+## Autor
+
+Victoria Sutachan
+
+
